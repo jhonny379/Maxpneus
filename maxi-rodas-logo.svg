@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <!-- Pneu principal -->
+  <g transform="translate(100, 100)">
+    <!-- Círculo externo do pneu -->
+    <circle cx="0" cy="0" r="90" fill="black" stroke="none"/>
+    
+    <!-- Padrão de sulcos do pneu -->
+    <g stroke="white" stroke-width="3" fill="none">
+      <!-- Sulcos curvos principais -->
+      <path d="M -70,-50 Q -40,-70 -10,-50 Q 20,-30 50,-50" opacity="0.8"/>
+      <path d="M -70,-30 Q -40,-50 -10,-30 Q 20,-10 50,-30" opacity="0.8"/>
+      <path d="M -70,-10 Q -40,-30 -10,-10 Q 20,10 50,-10" opacity="0.8"/>
+      <path d="M -70,10 Q -40,-10 -10,10 Q 20,30 50,10" opacity="0.8"/>
+      <path d="M -70,30 Q -40,10 -10,30 Q 20,50 50,30" opacity="0.8"/>
+      <path d="M -70,50 Q -40,30 -10,50 Q 20,70 50,50" opacity="0.8"/>
+      
+      <!-- Sulcos do lado oposto -->
+      <path d="M -50,-70 Q -30,-40 -50,-10 Q -70,20 -50,50" opacity="0.8"/>
+      <path d="M -30,-70 Q -10,-40 -30,-10 Q -50,20 -30,50" opacity="0.8"/>
+      <path d="M -10,-70 Q 10,-40 -10,-10 Q -30,20 -10,50" opacity="0.8"/>
+      <path d="M 10,-70 Q 30,-40 10,-10 Q -10,20 10,50" opacity="0.8"/>
+      <path d="M 30,-70 Q 50,-40 30,-10 Q 10,20 30,50" opacity="0.8"/>
+      <path d="M 50,-70 Q 70,-40 50,-10 Q 30,20 50,50" opacity="0.8"/>
+    </g>
+    
+    <!-- Aro da roda -->
+    <circle cx="0" cy="0" r="55" fill="white" stroke="black" stroke-width="2"/>
+    
+    <!-- Design do aro - 5 raios -->
+    <g fill="black">
+      <!-- Raio 1 -->
+      <path d="M 0,-45 L -15,-25 L -8,-15 L 8,-15 L 15,-25 Z"/>
+      <!-- Raio 2 -->
+      <path d="M 43,-14 L 25,-29 L 15,-23 L 15,-7 L 29,-1 Z" transform="rotate(72)"/>
+      <!-- Raio 3 -->
+      <path d="M 43,-14 L 25,-29 L 15,-23 L 15,-7 L 29,-1 Z" transform="rotate(144)"/>
+      <!-- Raio 4 -->
+      <path d="M 43,-14 L 25,-29 L 15,-23 L 15,-7 L 29,-1 Z" transform="rotate(216)"/>
+      <!-- Raio 5 -->
+      <path d="M 43,-14 L 25,-29 L 15,-23 L 15,-7 L 29,-1 Z" transform="rotate(288)"/>
+    </g>
+    
+    <!-- Centro da roda -->
+    <circle cx="0" cy="0" r="12" fill="black"/>
+    <!-- Parafusos -->
+    <circle cx="0" cy="-25" r="3" fill="black"/>
+    <circle cx="24" cy="-8" r="3" fill="black"/>
+    <circle cx="15" cy="20" r="3" fill="black"/>
+    <circle cx="-15" cy="20" r="3" fill="black"/>
+    <circle cx="-24" cy="-8" r="3" fill="black"/>
+  </g>
+  
+  <!-- Texto MAXI -->
+  <text x="280" y="80" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="black">MAXI</text>
+  
+  <!-- Texto RODAS -->
+  <text x="280" y="150" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="black">RODAS</text>
+</svg>
